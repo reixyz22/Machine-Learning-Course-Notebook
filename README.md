@@ -1,9 +1,9 @@
 # Machine Learning for Everybody by Kylie Ying - Course Notebook https://www.youtube.com/watch?v=i_LwzRVP7bg
 
 ## Overview
-This repository contains the Jupyter notebook used to follow along with the online course "Machine Learning for Everybody" by Kylie Ying. The course offers a comprehensive introduction to machine learning using Python, covering essential libraries such as Numpy, Pandas, TensorFlow, and Matplotlib. To interact with these notebooks, simply download them alongside their corresponding dataset. These datasets are real world data concerning bike sales in Seoul, South Korea; teloscope data, and seeds data.
+This repository contains the Jupyter notebooks I wrote to follow along with the online course "Machine Learning for Everybody" by Kylie Ying. The course offers a comprehensive introduction to machine learning using Python, covering essential libraries such as NumPy, Pandas, scikit-learn, TensorFlow, and Matplotlib. To interact with these notebooks, simply download them alongside their corresponding dataset. The datasets are real-world data: Seoul (South Korea) bike rental demand, MAGIC gamma telescope readings, and wheat seed measurements.
 
-## Course /Project/ Notes Content
+## Course Notes Content
 The course includes detailed explanations and practical examples of various machine learning techniques and models including:
 - Loss Functions
 - Data Splits
@@ -17,8 +17,9 @@ The course includes detailed explanations and practical examples of various mach
 ## Technologies Used
 - Python
 - Jupyter Notebook
-- Numpy
+- NumPy
 - Pandas
+- scikit-learn
 - TensorFlow
 - Matplotlib
 
@@ -26,12 +27,10 @@ The course includes detailed explanations and practical examples of various mach
 
 ### Clone the Repository
 ```bash
-git clone https://github.com/yourgithubusername/machine-learning-course-notebook.git
-cd machine-learning-course-notebook
-pip install -r requirements.txt
-jupyter notebook ML_LEARNING.ipynb
+git clone https://github.com/reixyz22/Machine-Learning-Course-Notebook.git
+cd Machine-Learning-Course-Notebook
+pip install numpy pandas matplotlib seaborn scikit-learn imbalanced-learn tensorflow
+jupyter notebook
 ```
-After opening the notebook in Jupyter, you can run each cell to see the output of the code blocks. The notebook is interactive, allowing you to modify the code and immediately see the results of your changes.
-
-You can adjust any of the paths or instructions as necessary to fit your specific repository setup.
+Open any notebook (Telescope, Seeds Unsupervised Learning, Bikes Linear Regression Model) and run each cell to see the output of the code blocks. The notebook is interactive, allowing you to modify the code and immediately see the results of your changes.
 
